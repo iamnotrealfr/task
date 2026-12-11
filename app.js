@@ -1,6 +1,6 @@
 // app.js - Simple Greeter & Task Utility
 const APP_NAME = "Git Mastery Lab";
-const VERSION = "1.1.0";
+const VERSION = "1.1.1";
 
 function greetUser(name) {
   const safeName = name ? name.trim() : "Guest";
