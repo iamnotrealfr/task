@@ -1,10 +1,9 @@
 // config.js - Application Runtime Configuration
 const CONFIG = {
   ENV: "production",
-  MAX_RETRIES: 0,
-  TIMEOUT_MS: 100,
+  MAX_RETRIES: 3,
+  TIMEOUT_MS: 8000,
   ENABLE_LOGIN: true,
-  MAX_USERS: 100,
+  MAX_USERS:100,
 };
-
 module.exports = CONFIG;
