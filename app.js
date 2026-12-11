@@ -3,7 +3,8 @@ const APP_NAME = "Git Mastery Lab";
 const VERSION = "1.1.0";
 
 function greetUser(name) {
-  return `Welcome to ${APP_NAME} (v${VERSION}), ${name}!`;
+  const safeName = name ? name.trim() : "Guest";
+  return `Welcome to ${APP_NAME} (v${VERSION}), ${safeName}!`;
 }
 
 function formatStatus(label, isReady) {
