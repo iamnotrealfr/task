@@ -2,7 +2,7 @@
 const { isValidUser } = require("./auth");
 
 const APP_NAME = "Git Mastery Lab";
-const VERSION = "1.1.0";
+const VERSION = "1.2.0.";
 
 function greetUser(name) {
   return `Welcome to ${APP_NAME} (v${VERSION}), ${name}!`;
