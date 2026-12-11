@@ -1,3 +1,4 @@
 v1.2.1 - Initial release notes
 v1.2.2 - Added logging support
 v1.2.4 - Performance tuning
+v1.2.5 - Ready for QA
