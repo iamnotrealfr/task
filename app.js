@@ -1,6 +1,6 @@
 // app.js - Simple Greeter & Task Utility
 const APP_NAME = "Git Mastery Lab";
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 
 function greetUser(name) {
   return `Welcome to ${APP_NAME} (v${VERSION}), ${name}!`;
@@ -12,7 +12,7 @@ function formatStatus(label, isReady) {
 }
 
 function calculateTasksLeft(total, completed) {
-  return total - completed;
+  return Math.max(0, total - completed);
 }
 
 console.log(greetUser("Developer"));
