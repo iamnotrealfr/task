@@ -4,7 +4,7 @@ function validateSignup(username, password) {
     return { ok: false, error: "Username too short" };
   }
   if (!password || password.length < 6) {
-    return { ok: false, error: "Weak passwrod" };
+    return { ok: false, error: "the password needs to be of atleast 6 cahracters" };
   }
   return { ok: true, error: null };
 }
