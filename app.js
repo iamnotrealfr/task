@@ -1,6 +1,9 @@
 // app.js - Simple Greeter & Task Utility
+const { isValidUser } = require("./auth");
+
 const APP_NAME = "Git Mastery Lab";
-const VERSION = "1.1.1";
+
+const VERSION = "1.2.0.";
 
 function greetUser(name) {
   const safeName = name ? name.trim() : "Guest";
@@ -17,5 +20,6 @@ function calculateTasksLeft(total, completed) {
 }
 
 console.log(greetUser("Developer"));
+console.log("Login allowed:", isValidUser("Developer"));
 console.log(formatStatus("Repository Setup", true));
 console.log("Tasks left:", calculateTasksLeft(8, 1));
