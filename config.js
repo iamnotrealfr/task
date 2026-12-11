@@ -5,5 +5,6 @@ const CONFIG = {
   TIMEOUT_MS: 8000,
   ENABLE_LOGIN: true,
   MAX_USERS:100,
+  ENABLE_SIGNUP: true,
 };
 module.exports = CONFIG;
